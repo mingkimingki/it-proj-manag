@@ -102,9 +102,11 @@ Cadangan manajemen (*management reserve*) milik sponsor tidak dimodelkan.
 ## 4. Data per *work package*
 
 Kolom rencana diambil dari Lampiran B Tugas 2. "Berjalan" = sedang dikerjakan pada tanggal status. % selesai pada *work package* yang sedang berjalan diukur dari hasil fisik:
-- 1.6.5: 2 dari 6 unit produksi selesai dirakit (33%);
-- 1.7.4: 7 dari 24 skenario uji integrasi lulus (29%);
+- 1.6.5: 2 dari 6 unit produksi selesai dirakit (2/6 = 33%);
+- 1.7.4: 8 dari 28 skenario uji integrasi lulus (8/28 = 29%);
 - 1.1.2 dan 1.1.3: *level of effort*, sebanding dengan waktu berjalan (65 dari 84 hari = 77%).
+
+Kolom % selesai di tabel dibulatkan; Excel memakai pecahan tepatnya (2/6, 8/28, 65/84).
 
 EV = BAC × % selesai. AC = biaya aktual yang tercatat.
 
@@ -301,17 +303,17 @@ Ringkasan: 8 risiko aktif = **1 High** (R-06), **5 Medium** (R-03, R-05, R-07, R
 Ambang warna mengikuti pola merah-kuning-hijau (RAG, PMBOK 7 §2.7.3.1). *Leading indicator* memberi tanda dini; *lagging indicator* mengukur hasil yang sudah terjadi (slide 11 hlm. 9; PMBOK 7 §2.7.1.1).
 
 <!-- tabel: kpi -->
-| ID | Kelompok | KPI | Rumus/sumber | Target | Hijau | Kuning | Merah | Aktual | Status | Jenis |
-|---|---|---|---|---|---|---|---|---|---|---|
-| K-01 | Proyek | SPI | EV / PV | ≥ 1,00 | ≥ 0,95 | 0,90 – < 0,95 | < 0,90 | 0,945 | Kuning | Lagging |
-| K-02 | Proyek | CPI | EV / AC | ≥ 1,00 | ≥ 0,95 | 0,90 – < 0,95 | < 0,90 | 0,941 | Kuning | Lagging |
-| K-03 | Proyek | Milestone tepat waktu | milestone jatuh tempo yang selesai tepat waktu ÷ milestone jatuh tempo | 100% | 100% | 80 – < 100% | < 80% | 3/3 = 100% | Hijau | Lagging |
-| K-04 | Proyek | Risiko High aktif | jumlah risiko aktif dengan skor ≥ 13 | 0 | 0 | 1 | ≥ 2 | 1 (R-06) | Kuning | Leading |
-| K-05 | Proyek | Bug kritis terbuka | jumlah bug kritis belum ditutup | 0 sebelum UAT (hari 76) | 0 | 1–2 | ≥ 3 | 2 (I-01, I-02) | Kuning | Leading |
-| K-06 | Produk (perangkat uji) | Keberhasilan kirim MQTT | dikirim ÷ (dikirim + gagal) | ≥ 99,5% | ≥ 99,5% | 98 – < 99,5% | < 98% | 53.386/53.386 = 100% | Hijau | Lagging |
-| K-07 | Produk (perangkat uji) | Frekuensi putus MQTT | jumlah putus ÷ unit-hari | ≤ 0,5/hari | ≤ 0,5 | > 0,5 – 1,0 | > 1,0 | 29/28 = 1,04/hari | Merah | Leading |
-| K-08 | Produk (sensor daya) | Kondisi daya | unit dengan tegangan aki minimum ≥ 12,2 V ÷ jumlah unit | 100% | 100% | 90 – < 100% | < 90% | 2/2 = 100% | Hijau | Leading |
-| K-09 | Produk (sensor arus) | Keberhasilan uji keluaran | perintah uji yang terdeteksi menyalakan sirene/lampu ÷ perintah uji | ≥ 99% | ≥ 99% | 95 – < 99% | < 95% | 39/40 = 97,5% | Kuning | Lagging |
+| ID | Kelompok | KPI | Rumus/sumber | Target | Hijau | Kuning | Merah | Aktual | Status | Jenis | Catatan |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| K-01 | Proyek | SPI | EV / PV | ≥ 1,00 | ≥ 0,95 | 0,90 – < 0,95 | < 0,90 | 0,945 | Kuning | Lagging | Jalur kritis mundur 4 hari kerja akibat R-01 |
+| K-02 | Proyek | CPI | EV / AC | ≥ 1,00 | ≥ 0,95 | 0,90 – < 0,95 | < 0,90 | 0,941 | Kuning | Lagging | Harga komponen, kirim kilat, dan lembur; CPI fase Pengadaan 0,90 |
+| K-03 | Proyek | Milestone tepat waktu | milestone jatuh tempo yang selesai tepat waktu ÷ milestone jatuh tempo | 100% | 100% | 80 – < 100% | < 80% | 3/3 = 100% | Hijau | Lagging | M1–M3 tepat waktu; M4–M6 diperkirakan +4 hari |
+| K-04 | Proyek | Risiko High aktif | jumlah risiko aktif dengan skor ≥ 13 | 0 | 0 | 1 | ≥ 2 | 1 (R-06) | Kuning | Leading | R-06 naik ke High setelah 2 bug kritis |
+| K-05 | Proyek | Bug kritis terbuka | jumlah bug kritis belum ditutup | 0 sebelum UAT (hari 76) | 0 | 1–2 | ≥ 3 | 2 (I-01, I-02) | Kuning | Leading | MQTT putus harian (I-01) dan reset watchdog (I-02) |
+| K-06 | Produk (perangkat uji) | Keberhasilan kirim MQTT | dikirim ÷ (dikirim + gagal) | ≥ 99,5% | ≥ 99,5% | 98 – < 99,5% | < 98% | 53.386/53.386 = 100% | Hijau | Lagging | Tidak ada pesan gagal selama 14 hari |
+| K-07 | Produk (perangkat uji) | Frekuensi putus MQTT | jumlah putus ÷ unit-hari | ≤ 0,5/hari | ≤ 0,5 | > 0,5 – 1,0 | > 1,0 | 29/28 = 1,04/hari | Merah | Leading | Putus setiap ±24 jam (I-01); diperbaiki sebelum uji kegagalan 1.7.5 |
+| K-08 | Produk (sensor daya) | Kondisi daya | unit dengan tegangan aki minimum ≥ 12,2 V ÷ jumlah unit | 100% | 100% | 90 – < 100% | < 90% | 2/2 = 100% | Hijau | Leading | Tegangan aki minimum 12,5–12,7 V |
+| K-09 | Produk (sensor arus) | Keberhasilan uji keluaran | perintah uji yang terdeteksi menyalakan sirene/lampu ÷ perintah uji | ≥ 99% | ≥ 99% | 95 – < 99% | < 95% | 39/40 = 97,5% | Kuning | Lagging | Lampu P2 1 kali tidak terdeteksi (I-03) |
 
 Ringkasan warna: 3 hijau, 5 kuning, 1 merah.
 
