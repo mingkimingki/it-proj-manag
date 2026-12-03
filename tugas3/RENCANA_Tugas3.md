@@ -37,7 +37,7 @@
 Setiap elemen harus memakai **data yang realistis** dan **visualisasi yang jelas**. Tugas terbaik dipresentasikan pada pertemuan berikutnya.
 
 **Catatan dari materi:**
-- Slide tidak memuat rumus EAC. Rumusnya ada di PMBOK 4 Bagian 7.3.2.2 (buku hlm. 183–184 = PDF hlm. 214–215): `EAC = AC + (BAC − EV)`, `EAC = BAC / CPI`, `EAC = AC + (BAC − EV) / (CPI × SPI)`. TCPI ada di Bagian 7.3.2.3: `TCPI = (BAC − EV) / (BAC − AC)`.
+- Slide tidak memuat rumus EAC. Rumusnya ada di PMBOK 4 Bagian 7.3.2.2 (buku hlm. 184–185 = PDF hlm. 215–216; dikoreksi 3 Des 2026, sebelumnya tertulis hlm. 183–184): `EAC = AC + (BAC − EV)`, `EAC = BAC / CPI`, `EAC = AC + (BAC − EV) / (CPI × SPI)`. TCPI ada di Bagian 7.3.2.3 (hlm. 185): `TCPI = (BAC − EV) / (BAC − AC)`.
 - Slide 18 ("Contoh Perhitungan EVM") menyebut PV sebagai "perkiraan biaya project dari awal hingga selesai". Itu definisi **BAC**. Slide 12 dan PMBOK mendefinisikan PV dengan benar. Tugas ini mengikuti slide 12 dan menampilkan BAC terpisah.
 - Pola penutup dashboard mengikuti slide 28 (simulasi Smart Campus): angka, lalu analisis, lalu tindakan PM.
 
@@ -47,7 +47,7 @@ Setiap elemen harus memakai **data yang realistis** dan **visualisasi yang jelas
 
 Dashboard memotret proyek SPDC pada satu **tanggal status**.
 
-**[USULAN] Tanggal status:** sekitar minggu ke-13 dari 19, setelah fitur diagnosa (1.6.4, hari kerja ke-56–60) selesai dan perangkat uji mulai mengirim data diagnostik.
+**[USULAN] Tanggal status:** Jumat, 9 April 2027, akhir minggu ke-14 dari 19 (hari kerja ke-70). Semula diusulkan minggu ke-13, lalu digeser karena dalam skenario fitur diagnosa (1.6.4) baru selesai hari ke-64, sehingga di minggu ke-13 data sensor daya dan keluaran baru berumur 1 hari (lihat `draf/data_monitoring.md` Bagian 1).
 
 **[USULAN] Skenario:** risiko R-01 (komponen terlambat) benar-benar terjadi, sehingga jalur kritis perangkat keras mundur (SPI < 1). Ongkos kirim kilat dan lembur membuat CPI sedikit < 1. Proyek terlambat dan sedikit boros, tetapi masih dapat dipulihkan.
 
@@ -146,7 +146,7 @@ Agar pindah alat murah, semua angka tetap bersumber dari `draf/data_monitoring.m
 
 | No | Hal | Status |
 |---|---|---|
-| 1 | Tanggal status (sekitar minggu ke-13) | [USULAN], diputuskan di Tahap 1 |
+| 1 | Tanggal status (minggu ke-14, 9 Apr 2027) | [USULAN] di `draf/data_monitoring.md` |
 | 2 | Skenario (R-01 terjadi; SPI < 1, CPI sedikit < 1) | [USULAN], diputuskan di Tahap 1 |
 | 3 | Laporan menyebut baseline diambil dari Tugas 2 dan mencantumkan keempat penyusunnya (termasuk Cucu Tri Eka Yuliana, yang tidak ikut di Tugas 3) | [USULAN] |
 | 4 | Pernyataan penggunaan AI seperti Bab 1.4 UTS | Pertanyaan untuk Tahap 3 |
