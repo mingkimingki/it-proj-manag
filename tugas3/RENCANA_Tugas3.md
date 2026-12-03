@@ -142,17 +142,20 @@ Agar pindah alat murah, semua angka tetap bersumber dari `draf/data_monitoring.m
 
 ---
 
-## 5. Hal yang masih terbuka
+## 5. Hal yang masih terbuka dan keputusan Tahap 3
 
 | No | Hal | Status |
 |---|---|---|
-| 1 | Tanggal status (minggu ke-14, 9 Apr 2027) | [USULAN] di `draf/data_monitoring.md` |
-| 2 | Skenario (R-01 terjadi; SPI < 1, CPI sedikit < 1) | [USULAN], diputuskan di Tahap 1 |
-| 3 | Laporan menyebut baseline diambil dari Tugas 2 dan mencantumkan keempat penyusunnya (termasuk Cucu Tri Eka Yuliana, yang tidak ikut di Tugas 3) | [USULAN] |
-| 4 | Pernyataan penggunaan AI seperti Bab 1.4 UTS | Pertanyaan untuk Tahap 3 |
-| 5 | Tabel pembagian kerja anggota | Pertanyaan untuk Tahap 3 |
+| 1 | Tanggal status (minggu ke-14, 9 Apr 2027) | Disetujui 3 Des 2026 |
+| 2 | Skenario (R-01 terjadi; SPI 0,945, CPI 0,941) beserta angka simulasi lain di `draf/data_monitoring.md` | Disetujui 3 Des 2026 |
+| 3 | Laporan menyebut baseline diambil dari Tugas 2 dan mencantumkan keempat penyusunnya (termasuk Cucu Tri Eka Yuliana, yang tidak ikut di Tugas 3) | Dipakai di laporan (3 Des 2026) |
+| 4 | Pernyataan penggunaan AI seperti Bab 1.4 UTS | Ya, disertakan (3 Des 2026) |
+| 5 | Tabel pembagian kerja anggota | Tidak disertakan (3 Des 2026) |
 | 6 | Tanyakan ke dosen apakah SPDC (peringatan dini IoT dengan pemantauan kondisi perangkat) termasuk topik IoT Monitoring | Opsional, bila sempat sebelum 9 Des |
 | 7 | Excel cukup atau pindah alat | Diputuskan paling lambat Sabtu, 5 Des (Bagian 4, Tahap 2) |
+| 8 | Penyederhanaan dashboard, tautan ke tab rincian, kotak "Cara membaca" | Tidak dikerjakan; dashboard tetap seperti hasil Tahap 2 (3 Des 2026) |
+| 9 | Analisis, enam tindakan korektif, dan EAC (2) sebagai EAC utama | Disetujui 3 Des 2026 (diserahkan kepada penyusun draf; koreksi tetap bisa dikerjakan) |
+| 10 | Slide | Dibagi per anggota: Eka slide 1–3 dan 10–11, Erlisnawati 4–6, Sri Rejeki 7–9 (3 Des 2026) |
 
 ---
 

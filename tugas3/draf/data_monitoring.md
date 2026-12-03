@@ -2,7 +2,7 @@
 
 > Berkas kerja Tugas 3 (Tahap 1). Dashboard Excel, laporan, dan slide **wajib** mengambil angka dari berkas ini. Kalau ada perubahan, ubah di sini dulu.
 > Disusun: Kamis, 3 Desember 2026. Lihat [RENCANA_Tugas3.md](../RENCANA_Tugas3.md) dan [PANDUAN_Tugas3.md](../PANDUAN_Tugas3.md).
-> **Status: seluruh isi berkas ini [USULAN]** sampai disetujui. Butir yang perlu dicek ulang diberi tanda **[CEK]**.
+> **Status: disetujui pengguna, Kamis 3 Desember 2026** (angka simulasi, analisis, tindakan korektif, dan EAC utama; lihat Bagian 14). Butir yang perlu dicek ulang diberi tanda **[CEK]**.
 > Baseline (WBS, jadwal, Risk Register) diambil dari Tugas 2 ([laporan_tugas2.md](../../tugas2/draf/laporan_tugas2.md)). Istilah dijelaskan di glosarium Panduan.
 
 ---
@@ -17,7 +17,7 @@
 | Lingkup | 6 perangkat di 3 wilayah percontohan DIY (Kota Yogyakarta, Kab. Sleman, Kab. Bantul) |
 | Mulai | Senin, 4 Januari 2027 (hari kerja ke-1) |
 | Selesai menurut baseline | Selasa, 11 Mei 2027 (hari kerja ke-92, M6) |
-| **Tanggal status** | **Jumat, 9 April 2027 = akhir minggu ke-14 = akhir hari kerja ke-70** [USULAN] |
+| **Tanggal status** | **Jumat, 9 April 2027 = akhir minggu ke-14 = akhir hari kerja ke-70** |
 | Cadangan waktu | 5 hari kerja (dari respons R-06 di Tugas 2), dipegang manajer proyek; batas paling lambat hari ke-97 (Selasa, 18 Mei 2027) |
 
 **Alasan memilih minggu ke-14 (bukan minggu ke-13 seperti di rencana):**
@@ -30,7 +30,7 @@
 
 ---
 
-## 2. Skenario sampai tanggal status [USULAN]
+## 2. Skenario sampai tanggal status
 
 | Minggu | Hari kerja | Kejadian |
 |---|---|---|
@@ -45,7 +45,7 @@
 
 ---
 
-## 3. Dasar anggaran [USULAN]
+## 3. Dasar anggaran
 
 Anggaran (BAC) disusun **dari bawah ke atas** per *work package* (*bottom-up estimating*, PMBOK 4 §7.1.2.4): biaya tenaga ditambah material.
 
@@ -182,13 +182,13 @@ Penyebab selisih AC terhadap anggaran:
 | SPI | EV / PV | 0,945 | Setiap hari kerja hanya menghasilkan 94,5% dari rencana |
 | CPI | EV / AC | 0,941 | Setiap Rp 1 hanya menghasilkan pekerjaan senilai Rp 0,94 |
 | EAC (1) | AC + (BAC − EV) | Rp 273.250.000 | Sisa pekerjaan berjalan sesuai anggaran (penyimpangan dianggap sekali terjadi) |
-| **EAC (2)** | **BAC / CPI** | **Rp 277.325.944** | **Efisiensi biaya sekarang berlanjut. [USULAN] dipakai sebagai EAC utama** |
+| **EAC (2)** | **BAC / CPI** | **Rp 277.325.944** | **Efisiensi biaya sekarang berlanjut. Dipakai sebagai EAC utama** |
 | EAC (3) | AC + (BAC − EV) / (CPI × SPI) | Rp 281.340.718 | Biaya dan jadwal sama-sama memengaruhi sisa pekerjaan (pesimis) |
 | ETC | EAC (2) − AC | Rp 69.025.944 | Biaya untuk menyelesaikan sisa pekerjaan |
 | VAC | BAC − EAC (2) | −Rp 16.375.944 | Diperkirakan melebihi BAC |
 | TCPI (BAC) | (BAC − EV) / (BAC − AC) | 1,234 | Efisiensi yang dibutuhkan agar tetap dalam BAC: **tidak realistis** (CPI sekarang 0,941) |
 
-**Alasan memakai EAC (2) sebagai EAC utama [USULAN]:** sebagian penyimpangan biaya memang sekali terjadi (komponen sudah dibeli), sehingga EAC (1) terlalu optimis. Namun sisa pekerjaan adalah pengujian dan pemasangan yang masih dibayangi R-06 (bug) dan bentrok alokasi EI (I-04). Jadi efisiensi biaya sekarang kemungkinan berlanjut.
+**Alasan memakai EAC (2) sebagai EAC utama:** sebagian penyimpangan biaya memang sekali terjadi (komponen sudah dibeli), sehingga EAC (1) terlalu optimis. Namun sisa pekerjaan adalah pengujian dan pemasangan yang masih dibayangi R-06 (bug) dan bentrok alokasi EI (I-04). Jadi efisiensi biaya sekarang kemungkinan berlanjut.
 
 **Perbandingan dengan cadangan:** EAC (2) Rp 277,3 juta melampaui anggaran proyek (BAC + cadangan kontinjensi = Rp 274,0 juta) sebesar **±Rp 3,3 juta**. EAC (1) Rp 273,25 juta masih di dalamnya.
 
@@ -345,7 +345,7 @@ Data RSSI (P2 −72 dBm, sedikit di bawah batas −70 dBm) dan reset *watchdog* 
 
 ---
 
-## 13. Analisis dan tindakan korektif [USULAN]
+## 13. Analisis dan tindakan korektif
 
 **Kesimpulan kondisi proyek:**
 - Proyek **terlambat** (SPI 0,945; jalur kritis mundur 4 hari kerja) dan **sedikit melebihi anggaran** (CPI 0,941). Penyebab utamanya R-01 (komponen terlambat), yang dampak jadwalnya sudah dikurangi dengan *fast tracking*.
@@ -366,9 +366,11 @@ Data RSSI (P2 −72 dBm, sedikit di bawah batas −70 dBm) dan reset *watchdog* 
 
 ---
 
-## 14. Hal yang perlu diputuskan pengguna
+## 14. Keputusan pengguna
 
-| No | Hal | Usulan |
+Nomor 1–7 serta Bagian 13 disetujui pengguna pada Kamis, 3 Desember 2026.
+
+| No | Hal | Isi |
 |---|---|---|
 | 1 | Tanggal status | Jumat, 9 April 2027 (minggu ke-14, hari ke-70) |
 | 2 | Skenario | R-01 terjadi; jalur kritis mundur 4 hari; SPI 0,945, CPI 0,941 |

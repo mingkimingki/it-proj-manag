@@ -112,7 +112,7 @@ PMBOK menyebut ketiga EAC sama-sama sah. Pilihannya bergantung pada penyebab pen
 ### 4.4 Cara menghitung EV di proyek ini
 
 - EV *work package* = BAC *work package* × % selesai.
-- % selesai diukur dari **hasil fisik** bila ada, misalnya 2 dari 6 unit dirakit atau 7 dari 24 skenario uji lulus. PMBOK 4 hlm. 181 meminta kriteria pengukuran kemajuan ditetapkan untuk setiap komponen WBS.
+- % selesai diukur dari **hasil fisik** bila ada, misalnya 2 dari 6 unit dirakit atau 8 dari 28 skenario uji lulus. PMBOK 4 hlm. 181 meminta kriteria pengukuran kemajuan ditetapkan untuk setiap komponen WBS.
 - Pekerjaan pendukung yang berjalan sepanjang proyek (1.1.2 rapat dan 1.1.3 pengendalian) dihitung sebagai *level of effort*: % selesai sebanding dengan waktu berjalan.
 
 ---

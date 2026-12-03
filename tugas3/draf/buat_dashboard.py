@@ -173,13 +173,13 @@ P.column_dimensions["B"].width = 26
 P.column_dimensions["C"].width = 60
 param = [
     ("Tanggal mulai proyek (hari kerja ke-1)", MULAI, TANGGAL, True, "data_monitoring.md Bagian 1"),
-    ("Tanggal status: hari kerja ke-", HARI_STATUS, "0", True, "data_monitoring.md Bagian 1 [USULAN]"),
+    ("Tanggal status: hari kerja ke-", HARI_STATUS, "0", True, "data_monitoring.md Bagian 1"),
     ("Tanggal status", "=WORKDAY(B4,B5-1)", TANGGAL_PANJANG, False, "Senin-Jumat; libur nasional tidak dilewati (sama dengan ClickUp Tugas 2) [CEK]"),
     ("Minggu ke- (status)", "=B5/5", "0", False, "Minggu ke-n berakhir pada hari kerja ke-5n"),
     ("Hari kerja terakhir menurut baseline (M6)", HARI_SELESAI, "0", True, "Jadwal Tugas 2, Lampiran B"),
     ("Cadangan waktu (hari kerja)", CADANGAN_WAKTU, "0", True, "Respons R-06 Tugas 2 (contingency reserve)"),
     ("Batas paling lambat (hari kerja ke-)", "=B8+B9", "0", False, ""),
-    ("Cadangan kontinjensi biaya (% dari BAC)", CADANGAN_PERSEN, "0%", True, "data_monitoring.md Bagian 3.4 [USULAN]; PMBOK 4 §7.1.2.6"),
+    ("Cadangan kontinjensi biaya (% dari BAC)", CADANGAN_PERSEN, "0%", True, "data_monitoring.md Bagian 3.4; PMBOK 4 §7.1.2.6"),
 ]
 for i, (label, nilai, fmt, masuk, ket) in enumerate(param, start=4):
     P.cell(i, 1, label).font = f()
@@ -201,7 +201,7 @@ for i, (kode, (peran, tarif)) in enumerate(TARIF.items(), start=16):
     tulis(P, i, 2, peran)
     tulis(P, i, 3, tarif, RP, masukan=True)
     REF_TARIF[kode] = f"Parameter!$C${i}"
-P.cell(i + 1, 1, "Sumber: data_monitoring.md Bagian 3.1 [USULAN]").font = f(9, color=TINTA2)
+P.cell(i + 1, 1, "Sumber: data_monitoring.md Bagian 3.1").font = f(9, color=TINTA2)
 
 # ================================================================ WBS_Anggaran
 W = L["WBS_Anggaran"]
@@ -293,7 +293,7 @@ evm = [
     ("SV % (SV/PV)", "=B9/B6", PERSEN, "SV / PV", ""),
     ("CV % (CV/EV)", "=B10/B7", PERSEN, "CV / EV", ""),
     ("EAC (1): sisa sesuai anggaran", "=B8+(B5-B7)", RP, "AC + (BAC − EV)", "Penyimpangan dianggap sekali terjadi (optimis)"),
-    ("EAC (2): efisiensi sekarang berlanjut", "=B5/B12", RP, "BAC / CPI", "EAC utama [USULAN]: sisa pekerjaan masih dibayangi R-06 dan I-04"),
+    ("EAC (2): efisiensi sekarang berlanjut", "=B5/B12", RP, "BAC / CPI", "EAC utama: sisa pekerjaan masih dibayangi R-06 dan I-04"),
     ("EAC (3): biaya dan jadwal", "=B8+(B5-B7)/(B12*B11)", RP, "AC + (BAC − EV) / (CPI × SPI)", "Jadwal ketat ikut memengaruhi biaya (pesimis)"),
     ("ETC (Estimate to Complete)", "=B19-B8", RP, "EAC (2) − AC", "Biaya untuk menyelesaikan sisa pekerjaan"),
     ("VAC (Variance at Completion)", "=B5-B19", RP, "BAC − EAC (2)", '=IF(B22<0,"Diperkirakan melebihi BAC","Diperkirakan dalam BAC")'),
@@ -888,7 +888,7 @@ gabung(BG_AKHIR + 1, 11, NKOL, "Fase: 1.1 Manajemen · 1.2 Analisis · 1.3 Desai
 
 # ---- Analisis PM (paling bawah)
 a = BG_AKHIR + 3
-judul_bagian(a, 1, NKOL, "Analisis Manajer Proyek dan tindakan korektif [USULAN]")
+judul_bagian(a, 1, NKOL, "Analisis Manajer Proyek dan tindakan korektif")
 bag13 = md[md.index("## 13. Analisis"):md.index("## 14.")]
 kesimpulan = [polos(x[2:]) for x in bag13.split("**Tindakan korektif**")[0].splitlines() if x.startswith("- ")]
 tindakan = [sel(x) for x in bag13.split("**Tindakan korektif**")[1].splitlines() if re.match(r"\| \d \|", x)]
