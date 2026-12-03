@@ -247,7 +247,7 @@ Dashboard yang baik tidak berhenti di angka. Slide 11 hlm. 28 mencontohkan polan
 
 ## 10. Rujukan
 
-- Syafrizal, M. (2026). *Monitoring and Controlling: KPI – EVM – Risk Monitoring – Dashboard* [Slide kuliah Pertemuan 11]. Program Magister Informatika, Universitas Amikom Yogyakarta.
+- Syafrizal, M. (2026). *Monitoring and Controlling: KPI – EVM – Risk Monitoring – Dashboard* [Slide kuliah Pertemuan 11]. Program Studi S2 PJJ Informatika, Universitas Amikom Yogyakarta.
 - Project Management Institute. (2008). *A Guide to the Project Management Body of Knowledge (PMBOK® Guide)* (4th ed.). PMI. Bagian 4.5 (hlm. 93), 6.5.2.7 (hlm. 156–157), 6.6 (hlm. 160), 7.1.2.6 (hlm. 173), 7.2.3.1 (hlm. 178), 7.3 (hlm. 179–187), 11.6 (hlm. 308). Nomor halaman PDF = halaman buku + 31.
 - Project Management Institute. (2021). *A Guide to the Project Management Body of Knowledge (PMBOK® Guide)* (7th ed.). PMI. Bagian 2.7.1.1 (Guide hlm. 95) dan 2.7.3.1 (Guide hlm. 106). Nomor halaman PDF = halaman Guide + 95.
 - Baseline proyek SPDC: laporan Tugas 2 kelompok (Eka Putra Kurnia, Erlisnawati, Sri Rejeki, Cucu Tri Eka Yuliana), `tugas2/draf/laporan_tugas2.md`.

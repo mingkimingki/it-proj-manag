@@ -276,7 +276,7 @@ teks(s, 9.0, 4.45, 3.9, 2.6, [
     "EKA PUTRA KURNIA — 25.55.2927",
     "ERLISNAWATI — 25.55.2882",
     "SRI REJEKI — 25.55.2906",
-    [("S2 Informatika — Universitas Amikom Yogyakarta", {"color": ABU})],
+    [("S2 PJJ Informatika — Universitas Amikom Yogyakarta", {"color": ABU})],
     [("Dosen: Melwin Syafrizal, S.Kom., M.Eng., Ph.D.", {"color": ABU})],
 ], size=13, color=TINTA, space_after=2)
 

@@ -3,7 +3,7 @@ judul: Dashboard Monitoring Proyek Sistem Peringatan Dini Cuaca Publik (SPDC) Be
 subjudul: Topik IoT Monitoring: Progress, KPI, EVM, Risk Status, Schedule Status, dan Budget Status
 jenis: Tugas Kelompok — IT Project Management
 anggota: EKA PUTRA KURNIA|25.55.2927; ERLISNAWATI|25.55.2882; SRI REJEKI|25.55.2906
-prodi: Program Studi S2 Informatika
+prodi: Program Studi S2 PJJ Informatika
 kampus: Universitas Amikom Yogyakarta
 dosen: Dosen Pengampu: Melwin Syafrizal, S.Kom., M.Eng., Ph.D.
 waktu: Semester Ganjil 2026/2027 — Desember 2026
@@ -495,13 +495,13 @@ Pada tanggal status, proyek sudah selesai 75,1% dari rencana 79,5%. Proyek **sed
 
 # Daftar Pustaka
 
-Kurnia, E. P., Erlisnawati, Rejeki, S., & Yuliana, C. T. E. (2026). *Rencana proyek sistem peringatan dini cuaca publik berbasis IoT (audio-visual) terintegrasi data BMKG: Work breakdown structure, jadwal proyek, dan risk register* [Laporan tugas kelompok]. Program Studi S2 Informatika, Universitas Amikom Yogyakarta.
+Kurnia, E. P., Erlisnawati, Rejeki, S., & Yuliana, C. T. E. (2026). *Rencana proyek sistem peringatan dini cuaca publik berbasis IoT (audio-visual) terintegrasi data BMKG: Work breakdown structure, jadwal proyek, dan risk register* [Laporan tugas kelompok]. Program Studi S2 PJJ Informatika, Universitas Amikom Yogyakarta.
 
 Project Management Institute. (2008). *A guide to the project management body of knowledge (PMBOK® Guide)* (4th ed.). Project Management Institute.
 
 Project Management Institute. (2021). *A guide to the project management body of knowledge (PMBOK® Guide)* (7th ed.). Project Management Institute.
 
-Syafrizal, M. (2026). *Monitoring and controlling: KPI – EVM – risk monitoring – dashboard: Pertemuan 11* [Slide perkuliahan]. Program Studi S2 Informatika, Universitas Amikom Yogyakarta.
+Syafrizal, M. (2026). *Monitoring and controlling: KPI – EVM – risk monitoring – dashboard: Pertemuan 11* [Slide perkuliahan]. Program Studi S2 PJJ Informatika, Universitas Amikom Yogyakarta.
 
 <!-- LANDSCAPE -->
 
